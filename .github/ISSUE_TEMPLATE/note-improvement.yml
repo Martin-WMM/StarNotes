@@ -1,0 +1,43 @@
+name: Note improvement
+description: Suggest a structure, clarity, link, tag, or reference improvement for a note.
+title: "[Note]: "
+labels:
+  - documentation
+  - notes
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for improvements to existing Obsidian notes, indexes, tags, or references.
+  - type: input
+    id: note-path
+    attributes:
+      label: Note path
+      description: Provide the note path or Obsidian wikilink.
+      placeholder: Notes/example.md or [[Example Note]]
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Improvement request
+      description: Describe what should be improved and why.
+      placeholder: Clarify the learning route, add backlinks, improve tags, or refine the explanation.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context or references
+      description: Add related notes, sources, screenshots, or examples if useful.
+      placeholder: Related notes, source links, formulas, diagrams, or reading references.
+    validations:
+      required: false
+  - type: checkboxes
+    id: obsidian-checks
+    attributes:
+      label: Obsidian checks
+      options:
+        - label: Preserve existing wikilinks and embeds.
+        - label: Keep frontmatter valid if the note has properties.
+        - label: Avoid renaming or moving notes unless link updates are included.

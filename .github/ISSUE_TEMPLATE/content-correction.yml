@@ -1,0 +1,45 @@
+name: Content correction
+description: Report a typo, broken link, formula issue, missing image, or factual correction.
+title: "[Correction]: "
+labels:
+  - correction
+  - notes
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: Provide the file, section, heading, or wikilink where the issue appears.
+      placeholder: Notes/topic/example.md#Section or [[Example Note#Section]]
+    validations:
+      required: true
+  - type: dropdown
+    id: correction-type
+    attributes:
+      label: Correction type
+      options:
+        - Typo or wording
+        - Broken wikilink
+        - Missing or broken image/embed
+        - Formula or notation issue
+        - Factual correction
+        - Metadata, tag, or frontmatter issue
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: current-problem
+    attributes:
+      label: Current problem
+      description: Explain what is wrong or unclear.
+      placeholder: Describe the incorrect text, link, formula, image, or metadata.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested fix
+      description: Provide a proposed correction if available.
+      placeholder: Add the corrected wording, formula, link target, or metadata value.
+    validations:
+      required: false

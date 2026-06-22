@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Personal note repository context
+    url: https://github.com/Martin-WMM/StarNotes
+    about: This repository is a personal Obsidian vault, so issues should focus on note quality, structure, links, and references.
